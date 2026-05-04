@@ -1,0 +1,2 @@
+# YAJIZN
+med.clinic
